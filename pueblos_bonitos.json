@@ -1,0 +1,114 @@
+[
+  {
+    "nombre": "Morella",
+    "provincia": "Castellón",
+    "lat": 40.6193,
+    "lon": -0.0954,
+    "rating": 9.8
+  },
+  {
+    "nombre": "Peñíscola",
+    "provincia": "Castellón",
+    "lat": 40.3592,
+    "lon": 0.4064,
+    "rating": 9.5
+  },
+  {
+    "nombre": "Vilafamés",
+    "provincia": "Castellón",
+    "lat": 40.1171,
+    "lon": -0.0524,
+    "rating": 9.4
+  },
+  {
+    "nombre": "Lucena del Cid",
+    "provincia": "Castellón",
+    "lat": 40.1307,
+    "lon": -0.2737,
+    "rating": 8.9
+  },
+  {
+    "nombre": "Mascarell",
+    "provincia": "Castellón",
+    "lat": 39.8556,
+    "lon": -0.1539,
+    "rating": 8.7
+  },
+  {
+    "nombre": "Bocairent",
+    "provincia": "Valencia",
+    "lat": 38.7668,
+    "lon": -0.6085,
+    "rating": 9.6
+  },
+  {
+    "nombre": "Requena",
+    "provincia": "Valencia",
+    "lat": 39.4888,
+    "lon": -1.0998,
+    "rating": 8.9
+  },
+  {
+    "nombre": "Chelva",
+    "provincia": "Valencia",
+    "lat": 39.7462,
+    "lon": -0.9958,
+    "rating": 9.1
+  },
+  {
+    "nombre": "Xàtiva",
+    "provincia": "Valencia",
+    "lat": 38.9892,
+    "lon": -0.5182,
+    "rating": 9.3
+  },
+  {
+    "nombre": "Guadalest",
+    "provincia": "Alicante",
+    "lat": 38.6765,
+    "lon": -0.1970,
+    "rating": 9.7
+  },
+  {
+    "nombre": "Altea",
+    "provincia": "Alicante",
+    "lat": 38.6024,
+    "lon": -0.0487,
+    "rating": 9.0
+  },
+  {
+    "nombre": "Villena",
+    "provincia": "Alicante",
+    "lat": 38.6371,
+    "lon": -0.8656,
+    "rating": 8.8
+  },
+  {
+    "nombre": "Polop",
+    "provincia": "Alicante",
+    "lat": 38.6220,
+    "lon": -0.1283,
+    "rating": 8.7
+  },
+  {
+    "nombre": "Albarracín",
+    "provincia": "Teruel",
+    "lat": 40.4080,
+    "lon": -1.4434,
+    "rating": 10
+  },
+  {
+    "nombre": "Mora de Rubielos",
+    "provincia": "Teruel",
+    "lat": 40.2510,
+    "lon": -0.7512,
+    "rating": 9.3
+  },
+  {
+    "nombre": "Mogarraz",
+    "provincia": "Cuenca",
+    "lat": 40.0810,
+    "lon": -2.1313,
+    "rating": 8.9
+  }
+]
